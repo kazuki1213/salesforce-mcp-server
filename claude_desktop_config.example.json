@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "salesforce": {
+      "command": "/absolute/path/to/salesforce-mcp-server/run.sh",
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

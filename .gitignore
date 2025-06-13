@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.js
+*.js.map
+*.d.ts
+!src/**/*.ts
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+log/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+Thumbs.db
+
+# Salesforce specific
+.sfdx/
+.sf/
+
+# MCP specific
+claude_desktop_config.json
+claude_desktop_config_*.json
+!claude_desktop_config.example.json
+
+# Local test files
+test-*.js
+test-*.ts
+!src/**/__tests__/**
+
+# Personal notes
+notes/
+TODO.md
+NOTES.md
